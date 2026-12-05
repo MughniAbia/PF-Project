@@ -1,0 +1,89 @@
+ 5 Users + Their Menu Options (6 each)
+1️⃣ Admin
+The boss of the whole asylum.
+
+#	Option
+1	Add / Manage Staff
+2	View All Patients
+3	Approve Admissions
+4	Manage Inventory (medicines, beds, supplies)
+5	View Reports & Stats
+6	Broadcast Notice
+2️⃣ Psychiatrist / Doctor
+The one with the couch.
+
+#	Option
+1	View Assigned Patients
+2	Add Diagnosis & Notes
+3	Prescribe Medicine (checks inventory)
+4	Schedule Session
+5	Message Family / Patient
+6	View Patient History
+3️⃣ Patient
+The reason this app exists.
+
+#	Option
+1	View My Profile
+2	View My Prescriptions
+3	View Session Schedule
+4	Message My Doctor
+5	Log Daily Mood
+6	Request Family Visit
+4️⃣ Family / Guardian
+The worried ones.
+
+#	Option
+1	View Patient Status
+2	Request Visit
+3	Message Doctor
+4	View Bills
+5	Approve Treatment Consent
+6	View Reports
+5️⃣ Nurse / Caretaker
+The ones who actually run the place.
+
+#	Option
+1	View Patient List
+2	Log Medicine Given (updates inventory)
+3	Update Patient Condition
+4	Report Incident
+5	View Inventory Stock
+6	Message Doctor
+📦 Inventory System (Your Special Request)
+Who manages what:
+
+Role	Inventory Power
+Admin	Full control — add, update, delete, view all
+Doctor	View stock, prescribe (reduces stock)
+Nurse	View stock, log medicine given (reduces stock)
+Patient	View only (their prescribed items)
+Family	No access
+Inventory Categories:
+
+Category	Examples
+💊 Medicines	Antidepressants, sedatives, vitamins
+🛏️ Beds	Total beds, occupied, available
+🧻 Supplies	Bandages, gloves, sanitizer
+🍽️ Food Stock	Meals per day, dietary items
+🪑 Furniture	Chairs, tables, therapy couches
+Inventory File Structure:
+
+text
+inventory.txt
+-----------------------------
+item_id | name | category | qty | unit | expiry | min_stock
+Auto Features:
+
+⚠️ Low stock alert when qty < min_stock
+
+⏰ Expiry warning for medicines
+
+🔄 Auto-deduct when doctor prescribes or nurse logs dose
+
+💬 Messaging System (Multi-Channel)
+From → To	Purpose
+Patient ↔ Doctor	Symptoms, concerns
+Family ↔ Doctor	Updates, consent
+Nurse ↔ Doctor	Incidents, meds
+Admin → Everyone	Broadcast notices
+Family ↔ Patient	Visit coordination
